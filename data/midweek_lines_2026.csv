@@ -85,17 +85,17 @@ game_id,season,week,away_team,home_team,spread_line,total_line,away_spread,home_
 2026_12_WAS_ARI,2026,12,WAS,ARI,-6.5,41.5,-6.5,6.5,-118,-102,-111,-108,-348,279,Owner-supplied DraftKings board,2026-11-27,17.5,24.0,2026-11-27_midweek_weeks12_13,Midweek
 2026_12_LV_CLE,2026,12,LV,CLE,4.5,39.5,4.5,-4.5,-114,-105,-107,-112,197,-238,Owner-supplied DraftKings board,2026-11-27,22.0,17.5,2026-11-27_midweek_weeks12_13,Midweek
 2026_12_CAR_TB,2026,12,CAR,TB,3,43.5,3,-3,-112,-107,-110,-109,134,-159,Owner-supplied DraftKings board,2026-11-27,23.25,20.25,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_KC_LA,2026,13,KC,LA,1.5,44.5,1.5,-1.5,-121,101,-107,-112,-108,-109,Owner-supplied DraftKings board,2026-11-27,23.0,21.5,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_SF_NYG,2026,13,SF,NYG,-6.5,47.5,-6.5,6.5,-110,-110,-110,-110,-295,241,Owner-supplied DraftKings board,2026-11-27,20.5,27.0,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_MIA_DEN,2026,13,MIA,DEN,14.5,39.5,14.5,-14.5,-114,-106,-110,-109,710,-1100,Owner-supplied DraftKings board,2026-11-27,27.0,12.5,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_GB_NO,2026,13,GB,NO,-4.5,46.5,-4.5,4.5,-118,-102,-104,-115,-227,189,Owner-supplied DraftKings board,2026-11-27,21.0,25.5,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_CIN_CLE,2026,13,CIN,CLE,-6,46.5,-6,6,-110,-110,-113,-106,-257,212,Owner-supplied DraftKings board,2026-11-27,20.25,26.25,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_JAX_CHI,2026,13,JAX,CHI,3,49.5,3,-3,-115,-104,-115,-104,130,-154,Owner-supplied DraftKings board,2026-11-27,26.25,23.25,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_DET_ATL,2026,13,DET,ATL,-3.5,49.5,-3.5,3.5,-104,-115,-115,-104,-188,157,Owner-supplied DraftKings board,2026-11-27,23.0,26.5,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_LAC_TB,2026,13,LAC,TB,5.5,40.5,5.5,-5.5,-110,-110,-110,-110,209,-253,Owner-supplied DraftKings board,2026-11-27,23.0,17.5,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_WAS_TEN,2026,13,WAS,TEN,-4.5,47.5,-4.5,4.5,-109,-110,-110,-110,-230,191,Owner-supplied DraftKings board,2026-11-27,21.5,26.0,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_PHI_ARI,2026,13,PHI,ARI,-3,37.5,-3,3,-115,-104,-106,-114,-167,141,Owner-supplied DraftKings board,2026-11-27,17.25,20.25,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_BUF_NE,2026,13,BUF,NE,-12.5,44.5,-12.5,12.5,-110,-110,-109,-110,-790,555,Owner-supplied DraftKings board,2026-11-27,16.0,28.5,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_CAR_MIN,2026,13,CAR,MIN,5.5,43.5,5.5,-5.5,-110,-109,-104,-115,201,-243,Owner-supplied DraftKings board,2026-11-27,24.5,19.0,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_HOU_PIT,2026,13,HOU,PIT,-4.5,41.5,-4.5,4.5,-108,-111,-110,-109,-221,183,Owner-supplied DraftKings board,2026-11-27,18.5,23.0,2026-11-27_midweek_weeks12_13,Midweek
-2026_13_DAL_SEA,2026,13,DAL,SEA,6,51.5,6,-6,-110,-109,-110,-110,223,-272,Owner-supplied DraftKings board,2026-11-27,28.75,22.75,2026-11-27_midweek_weeks12_13,Midweek
+2026_13_KC_LA,2026,13,KC,LA,-2.5,43.5,-2.5,2.5,-106,-113,-111,-108,-130,111,User-supplied sportsbook board,2026-12-01,20.5,23.0,2026-12-01_early_week13,Early Week
+2026_13_DET_ATL,2026,13,DET,ATL,-5.5,52.5,-5.5,5.5,-107,-112,-111,-108,-258,212,User-supplied sportsbook board,2026-12-01,23.5,29.0,2026-12-01_early_week13,Early Week
+2026_13_SF_NYG,2026,13,SF,NYG,-6,45.5,-6,6,-107,-112,-114,-105,-283,232,User-supplied sportsbook board,2026-12-01,19.75,25.75,2026-12-01_early_week13,Early Week
+2026_13_GB_NO,2026,13,GB,NO,-7,44.5,-7,7,-108,-111,-105,-115,-331,267,User-supplied sportsbook board,2026-12-01,18.75,25.75,2026-12-01_early_week13,Early Week
+2026_13_WAS_TEN,2026,13,WAS,TEN,-5.5,48.5,-5.5,5.5,-109,-110,-110,-109,-268,220,User-supplied sportsbook board,2026-12-01,21.5,27.0,2026-12-01_early_week13,Early Week
+2026_13_CIN_CLE,2026,13,CIN,CLE,-7,43.5,-7,7,-114,-105,-102,-118,-362,289,User-supplied sportsbook board,2026-12-01,18.25,25.25,2026-12-01_early_week13,Early Week
+2026_13_JAX_CHI,2026,13,JAX,CHI,3.5,47.5,3.5,-3.5,-112,-107,-107,-113,160,-191,User-supplied sportsbook board,2026-12-01,25.5,22.0,2026-12-01_early_week13,Early Week
+2026_13_MIA_DEN,2026,13,MIA,DEN,14.5,35.5,14.5,-14.5,-106,-113,-117,-103,820,-1380,User-supplied sportsbook board,2026-12-01,25.0,10.5,2026-12-01_early_week13,Early Week
+2026_13_LAC_TB,2026,13,LAC,TB,7,40.5,7,-7,-107,-112,-110,-109,313,-396,User-supplied sportsbook board,2026-12-01,23.75,16.75,2026-12-01_early_week13,Early Week
+2026_13_PHI_ARI,2026,13,PHI,ARI,-4.5,38.5,-4.5,4.5,-114,-106,-104,-115,-222,185,User-supplied sportsbook board,2026-12-01,17.0,21.5,2026-12-01_early_week13,Early Week
+2026_13_BUF_NE,2026,13,BUF,NE,-9.5,42.5,-9.5,9.5,-113,-106,-118,-102,-504,386,User-supplied sportsbook board,2026-12-01,16.5,26.0,2026-12-01_early_week13,Early Week
+2026_13_CAR_MIN,2026,13,CAR,MIN,6.5,43.5,6.5,-6.5,-110,-110,-118,-102,248,-306,User-supplied sportsbook board,2026-12-01,25.0,18.5,2026-12-01_early_week13,Early Week
+2026_13_HOU_PIT,2026,13,HOU,PIT,-2.5,40.5,-2.5,2.5,-118,-102,-108,-111,-147,125,User-supplied sportsbook board,2026-12-01,19.0,21.5,2026-12-01_early_week13,Early Week
+2026_13_DAL_SEA,2026,13,DAL,SEA,6.5,51.5,6.5,-6.5,-105,-115,-109,-110,245,-300,User-supplied sportsbook board,2026-12-01,29.0,22.5,2026-12-01_early_week13,Early Week
