@@ -357,7 +357,7 @@ season,week,team,conference,division,off_injury_adj,def_injury_adj
 2026,12,TB,NFC,NFC South,0,0.80
 2026,12,TEN,AFC,AFC South,-0.34,1.69
 2026,12,WAS,NFC,NFC East,-1.27,0
-2026,13,ARI,NFC,NFC West,-0.92,0.4
+2026,13,ARI,NFC,NFC West,-0.68,0.4
 2026,13,ATL,NFC,NFC South,-1.05,1.02
 2026,13,BUF,AFC,AFC East,0,-0.07
 2026,13,CAR,NFC,NFC South,0,0.74
@@ -376,7 +376,7 @@ season,week,team,conference,division,off_injury_adj,def_injury_adj
 2026,13,MIA,AFC,AFC East,-1.91,0.89
 2026,13,MIN,NFC,NFC North,-1.10,0.73
 2026,13,NE,AFC,AFC East,-6.38,0.11
-2026,13,NO,NFC,NFC South,-2.30,0
+2026,13,NO,NFC,NFC South,-4.00,0
 2026,13,NYG,NFC,NFC East,0,0.37
 2026,13,PHI,NFC,NFC East,-0.55,0.71
 2026,13,PIT,AFC,AFC North,-0.33,0
