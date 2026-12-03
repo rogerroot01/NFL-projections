@@ -370,7 +370,7 @@ season,week,team,conference,division,off_injury_adj,def_injury_adj
 2026,13,GB,NFC,NFC North,-0.17,0
 2026,13,HOU,AFC,AFC South,-0.66,0.35
 2026,13,JAX,AFC,AFC South,-0.86,-0.30
-2026,13,KC,AFC,AFC West,0.35,0
+2026,13,KC,AFC,AFC West,-0.65,0
 2026,13,LA,NFC,NFC West,-3.71,0
 2026,13,LAC,AFC,AFC West,-7,0.57
 2026,13,MIA,AFC,AFC East,-1.91,0.89
