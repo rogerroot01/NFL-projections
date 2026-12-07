@@ -113,3 +113,19 @@ game_id,season,week,away_team,home_team,spread_line,total_line,away_spread,home_
 2026_14_NYG_SEA,2026,14,NYG,SEA,7,42.5,7,-7,-108,-111,-104,-115,257,-318,Owner-supplied DraftKings board,2026-12-05,24.75,17.75,2026-12-05_midweek_weeks13_14,Midweek
 2026_14_BUF_GB,2026,14,BUF,GB,-3,46.5,-3,3,-104,-115,-110,-109,-152,128,Owner-supplied DraftKings board,2026-12-05,21.75,24.75,2026-12-05_midweek_weeks13_14,Midweek
 2026_14_PIT_JAX,2026,14,PIT,JAX,7,42.5,7,-7,-107,-112,-110,-110,251,-310,Owner-supplied DraftKings board,2026-12-05,24.75,17.75,2026-12-05_midweek_weeks13_14,Midweek
+2026_13_DAL_SEA,2026,13,DAL,SEA,6,51.5,6,-6,-108,-111,-105,-114,216,-263,Owner-supplied DraftKings board,2026-12-07,28.75,22.75,2026-12-07_early_weeks13_14,Early Week
+2026_14_MIN_NE,2026,14,MIN,NE,-5.5,39.5,-5.5,5.5,-105,-114,-111,-108,-246,203,Owner-supplied DraftKings board,2026-12-07,17.0,22.5,2026-12-07_early_weeks13_14,Early Week
+2026_14_DEN_NYJ,2026,14,DEN,NYJ,-3,41.5,-3,3,-117,-102,-114,-105,-177,149,Owner-supplied DraftKings board,2026-12-07,19.25,22.25,2026-12-07_early_weeks13_14,Early Week
+2026_14_TEN_DET,2026,14,TEN,DET,8.5,54.5,8.5,-8.5,-111,-108,-120,100,355,-456,Owner-supplied DraftKings board,2026-12-07,31.5,23.0,2026-12-07_early_weeks13_14,Early Week
+2026_14_KC_CIN,2026,14,KC,CIN,-2.5,47.5,-2.5,2.5,-111,-108,-113,-107,-142,120,Owner-supplied DraftKings board,2026-12-07,22.5,25.0,2026-12-07_early_weeks13_14,Early Week
+2026_14_IND_PHI,2026,14,IND,PHI,3,41.5,3,-3,-110,-109,-105,-114,135,-160,Owner-supplied DraftKings board,2026-12-07,22.25,19.25,2026-12-07_early_weeks13_14,Early Week
+2026_14_CHI_MIA,2026,14,CHI,MIA,-16.5,43.5,-16.5,16.5,-117,-103,-102,-118,-1920,1000,Owner-supplied DraftKings board,2026-12-07,13.5,30.0,2026-12-07_early_weeks13_14,Early Week
+2026_14_ATL_CLE,2026,14,ATL,CLE,4.5,36.5,4.5,-4.5,-111,-108,-116,-103,180,-217,Owner-supplied DraftKings board,2026-12-07,20.5,16.0,2026-12-07_early_weeks13_14,Early Week
+2026_14_NO_CAR,2026,14,NO,CAR,5.5,45.5,5.5,-5.5,-103,-116,-120,100,213,-258,Owner-supplied DraftKings board,2026-12-07,25.5,20.0,2026-12-07_early_weeks13_14,Early Week
+2026_14_TB_BAL,2026,14,TB,BAL,2.5,43.5,2.5,-2.5,-111,-108,-107,-112,115,-136,Owner-supplied DraftKings board,2026-12-07,23.0,20.5,2026-12-07_early_weeks13_14,Early Week
+2026_14_HOU_WAS,2026,14,HOU,WAS,-2.5,44.5,-2.5,2.5,-116,-103,-113,-106,-140,118,Owner-supplied DraftKings board,2026-12-07,21.0,23.5,2026-12-07_early_weeks13_14,Early Week
+2026_14_LAC_LV,2026,14,LAC,LV,3.5,43.5,3.5,-3.5,-118,-101,-112,-107,151,-179,Owner-supplied DraftKings board,2026-12-07,23.5,20.0,2026-12-07_early_weeks13_14,Early Week
+2026_14_LA_SF,2026,14,LA,SF,5.5,46.5,5.5,-5.5,-104,-115,-115,-104,206,-250,Owner-supplied DraftKings board,2026-12-07,26.0,20.5,2026-12-07_early_weeks13_14,Early Week
+2026_14_NYG_SEA,2026,14,NYG,SEA,6.5,40.5,6.5,-6.5,-105,-115,-110,-109,234,-287,Owner-supplied DraftKings board,2026-12-07,23.5,17.0,2026-12-07_early_weeks13_14,Early Week
+2026_14_BUF_GB,2026,14,BUF,GB,-2.5,49.5,-2.5,2.5,-118,-101,-114,-106,-149,126,Owner-supplied DraftKings board,2026-12-07,23.5,26.0,2026-12-07_early_weeks13_14,Early Week
+2026_14_PIT_JAX,2026,14,PIT,JAX,6.5,40.5,6.5,-6.5,-110,-110,-117,-102,220,-267,Owner-supplied DraftKings board,2026-12-07,23.5,17.0,2026-12-07_early_weeks13_14,Early Week
