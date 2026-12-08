@@ -348,10 +348,9 @@ default_legacy_agreement <- 50
 
 nextgen_default_families <- function(group_id) {
   switch(group_id,
-    ng_early_direct = c("weighted_linear_regression", "decision_tree_rpart",
+    ng_early_direct = c("decision_tree_rpart", "random_forest_ranger",
                         "gbm_boosted_trees", "xgboost_regression"),
-    ng_late_direct = c("elastic_net_lasso", "weighted_linear_regression", "decision_tree_rpart",
-                       "random_forest_ranger", "xgboost_regression"),
+    ng_late_direct = c("decision_tree_rpart", "gbm_boosted_trees"),
     ng_early_implied = c("elastic_net_lasso", "decision_tree_rpart"),
     names(next_gen_family_labels)
   )
@@ -1806,7 +1805,7 @@ ui <- fluidPage(
           ),
           helpText("2026 source: Forecast Team Off Def Injuries. With both adjustments enabled, spread uses home F minus away G; home and away scores use H and I, and the total uses H plus I."),
           actionButton("ng_cons_view_adjustments", "View 2026 adjustments", class = "btn-default"),
-          sliderInput("ng_cons_agree", "Minimum agreement", min = 50, max = 100, value = default_source_agreement, step = 5, post = "%"),
+          sliderInput("ng_cons_agree", "Minimum agreement", min = 50, max = 100, value = 50, step = 5, post = "%"),
           sliderInput("ng_cons_min_win", "Minimum model win rate", min = 40, max = 60, value = default_nextgen_win_rate, step = 1, post = "%"),
           actionButton("ng_cons_run", "Build next-gen consensus", class = "btn-primary"),
           tags$hr(),
