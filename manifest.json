@@ -2169,7 +2169,7 @@
       "checksum": "093910ada62c58828eedb9ff8a9e4c6a"
     },
     "data/compact_models.rds": {
-      "checksum": "cc1a0a4c61a0fe0bd66e5eb336d6ae0a"
+      "checksum": "9b1a82738c0695b6d2e1f926f685e5d9"
     },
     "data/current_lines_2026.csv": {
       "checksum": "f8f56e32c2c25a3d4c7324bd1ac3db5a"
@@ -2181,7 +2181,7 @@
       "checksum": "c88ef49e483d3ea931e14573187046f3"
     },
     "data/forecast_team_off_def_injuries_2026.csv": {
-      "checksum": "b9e3540bd19202a844493f179db28b37"
+      "checksum": "9d5a2d2ef51198a21a444333427ad6d2"
     },
     "data/hiddengame_future_team_injury_adjustments_2026.csv": {
       "checksum": "17f689c227403548f9ebb36378a00487"
@@ -2202,7 +2202,7 @@
       "checksum": "cc6aa5b5aa95e4c82b5649a10daa27fa"
     },
     "data/nextgen_compact_models.rds": {
-      "checksum": "eb9cd79fd934935371c5643abdfbb428"
+      "checksum": "6883aa7c2dd5265bf334892d7f6dd876"
     },
     "data/nextgen_model_inventory.rds": {
       "checksum": "1b35c5c0db5ba70d8d74300fab3f3d17"
@@ -2247,19 +2247,19 @@
       "checksum": "9f8a5c1bcff55c835c184f5a91fdd756"
     },
     "data/current_results_2026.csv": {
-      "checksum": "2f2a4998afe839a005c416fdf9df103f"
+      "checksum": "2670cb01c08c441e4cef276455698549"
     },
     "data/nextgen_clean_refit_models.rds": {
-      "checksum": "17bb80299b02d63e628b798bb0957213"
+      "checksum": "a4de55328b9344c8238848bb5432cf9a"
     },
     "R/nextgen_probability.R": {
       "checksum": "cba85d3e71d8482dbb059b57d7f50fe7"
     },
     "data/nextgen_probability.rds": {
-      "checksum": "eebf7563436b38ed6bac3e3812bdfe66"
+      "checksum": "07c8c8b4615f9a8f7f4f6be4e10fdbe8"
     },
     "data/nextgen_probability_late.rds": {
-      "checksum": "49447098f9398474655a0ef2ebb504af"
+      "checksum": "22b14bd81f4e7e0eadf9af3ea807e049"
     },
     "data/circa_million_2026_week_10.csv": {
       "checksum": "0cb056e4fbaca1f32eb74448500ff143"
@@ -2271,10 +2271,10 @@
       "checksum": "f464d9238aa67fc7e48e9ec1840e19c0"
     },
     "data/nextgen_cover.rds": {
-      "checksum": "fea50d66baa1971a1636d9284819f79f"
+      "checksum": "2184418fdf70ada12c8b0b77e99b5814"
     },
     "data/nextgen_win_cover.rds": {
-      "checksum": "c97e1a62f3b643adfea56b3e89c757e4"
+      "checksum": "88378702639b79f567bbaa1fc3faec11"
     },
     "R/ensemble_vote.R": {
       "checksum": "3f2792e8c99e0ddcb99c9b53e8176da9"
