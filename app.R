@@ -341,9 +341,10 @@ next_gen_family_labels <- c(
   xgboost_regression = "XGBoost Regression"
 )
 
-default_consensus_win_rate <- 50
+default_consensus_win_rate <- 40
 default_nextgen_win_rate <- 40
-default_legacy_families <- c("ScoresTrees", "ScoresLateReg", "Billy")
+default_legacy_families <- "ScoresLateReg"
+default_legacy_agreement <- 50
 
 nextgen_default_families <- function(group_id) {
   switch(group_id,
@@ -1731,7 +1732,7 @@ ui <- fluidPage(
           ),
           helpText("2026 source: Forecast Team Off Def Injuries. With both adjustments enabled, spread uses home F minus away G; home and away scores use H and I, and the total uses H plus I."),
           actionButton("cons_view_adjustments", "View 2026 adjustments", class = "btn-default"),
-          sliderInput("cons_agree", "Minimum agreement", min = 50, max = 100, value = default_source_agreement, step = 5, post = "%"),
+          sliderInput("cons_agree", "Minimum agreement", min = 50, max = 100, value = default_legacy_agreement, step = 5, post = "%"),
           sliderInput("cons_min_win", "Minimum model win rate", min = 40, max = 60, value = default_consensus_win_rate, step = 1, post = "%"),
           actionButton("cons_run", "Build consensus", class = "btn-primary"),
           tags$hr(),
@@ -3270,7 +3271,7 @@ server <- function(input, output, session) {
     line_source <- input$cons_line_source %||% default_live_line_source
     injury_source <- input$cons_injury_source %||% "apply"
     apply_amortization <- isTRUE(input$cons_apply_amortization)
-    min_agree <- (input$cons_agree %||% default_source_agreement) / 100
+    min_agree <- (input$cons_agree %||% default_legacy_agreement) / 100
     withProgress(message = "Building consensus, please wait...", value = 0, {
       selected_seasons <- unique(c(as.integer(input$cons_seasons %||% integer()), as.integer(input$cons_future_seasons %||% integer())))
       if (length(selected_seasons) == 0 || all(is.na(selected_seasons))) {
@@ -3597,7 +3598,7 @@ server <- function(input, output, session) {
       ungroup() %>%
       select(-.signal_key, -.home_first)
     aggregate_circa_model_rows(long, "Legacy",
-                               if (include_all) 0 else (input$cons_agree %||% default_source_agreement) / 100)
+                               if (include_all) 0 else (input$cons_agree %||% default_legacy_agreement) / 100)
   }
 
   build_circa_nextgen_source <- function(lines, include_all = FALSE) {
