@@ -2181,10 +2181,10 @@
       "checksum": "c88ef49e483d3ea931e14573187046f3"
     },
     "data/forecast_team_off_def_injuries_2026.csv": {
-      "checksum": "b9588a437837e834561b54895e939725"
+      "checksum": "2e7e071fed6001d1804d6ff92ee3be80"
     },
     "data/hiddengame_future_team_injury_adjustments_2026.csv": {
-      "checksum": "8cb106c3e78f6bee656a9376923cb487"
+      "checksum": "43ab63f95c4782f6122dfd5227e3186d"
     },
     "data/hiddengame_injury_adjustments.csv": {
       "checksum": "c11ad7d4d450731a0bf079c62d6dac5a"
@@ -2247,7 +2247,7 @@
       "checksum": "9f8a5c1bcff55c835c184f5a91fdd756"
     },
     "data/current_results_2026.csv": {
-      "checksum": "2670cb01c08c441e4cef276455698549"
+      "checksum": "71bcd2a46c5a15188817d81fcde9c379"
     },
     "data/nextgen_clean_refit_models.rds": {
       "checksum": "a4de55328b9344c8238848bb5432cf9a"
