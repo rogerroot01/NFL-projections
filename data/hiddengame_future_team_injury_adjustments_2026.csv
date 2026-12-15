@@ -441,7 +441,7 @@ season,week,team,conference,division,off_injury_adj,def_injury_adj
 2026,15,NYG,NFC,NFC East,0.00,0.00
 2026,15,NYJ,AFC,AFC East,0.00,0.00
 2026,15,PHI,NFC,NFC East,-0.53,0.27
-2026,15,PIT,AFC,AFC North,-0.25,0.50
+2026,15,PIT,AFC,AFC North,-0.17,0.41
 2026,15,SEA,NFC,NFC West,-0.33,0.40
 2026,15,SF,NFC,NFC West,-0.25,0.00
 2026,15,TB,NFC,NFC South,0.00,0.00
@@ -473,7 +473,7 @@ season,week,team,conference,division,off_injury_adj,def_injury_adj
 2026,16,NYG,NFC,NFC East,0.00,0.00
 2026,16,NYJ,AFC,AFC East,0.00,0.00
 2026,16,PHI,NFC,NFC East,-0.40,0.13
-2026,16,PIT,AFC,AFC North,-0.17,0.40
+2026,16,PIT,AFC,AFC North,0.00,0.31
 2026,16,SEA,NFC,NFC West,-0.25,0.33
 2026,16,SF,NFC,NFC West,-0.17,0.00
 2026,16,TB,NFC,NFC South,0.00,0.00
@@ -505,7 +505,7 @@ season,week,team,conference,division,off_injury_adj,def_injury_adj
 2026,17,NYG,NFC,NFC East,0.00,0.00
 2026,17,NYJ,AFC,AFC East,0.00,0.00
 2026,17,PHI,NFC,NFC East,-0.27,0.00
-2026,17,PIT,AFC,AFC North,0.00,0.30
+2026,17,PIT,AFC,AFC North,0.00,0.21
 2026,17,SEA,NFC,NFC West,-0.17,0.27
 2026,17,SF,NFC,NFC West,0.00,0.00
 2026,17,TB,NFC,NFC South,0.00,0.00
@@ -537,7 +537,7 @@ season,week,team,conference,division,off_injury_adj,def_injury_adj
 2026,18,NYG,NFC,NFC East,0.00,0.00
 2026,18,NYJ,AFC,AFC East,0.00,0.00
 2026,18,PHI,NFC,NFC East,-0.13,0.00
-2026,18,PIT,AFC,AFC North,0.00,0.20
+2026,18,PIT,AFC,AFC North,0.00,0.10
 2026,18,SEA,NFC,NFC West,0.00,0.20
 2026,18,SF,NFC,NFC West,0.00,0.00
 2026,18,TB,NFC,NFC South,0.00,0.00

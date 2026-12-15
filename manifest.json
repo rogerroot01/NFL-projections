@@ -2169,7 +2169,7 @@
       "checksum": "093910ada62c58828eedb9ff8a9e4c6a"
     },
     "data/compact_models.rds": {
-      "checksum": "9b1a82738c0695b6d2e1f926f685e5d9"
+      "checksum": "5e7bc593c8146b924d5809130d3c1587"
     },
     "data/current_lines_2026.csv": {
       "checksum": "bfcb9b471db78211c77f861764b2025e"
@@ -2181,10 +2181,10 @@
       "checksum": "b5e63e85122a72053c61ab0fa6351c1d"
     },
     "data/forecast_team_off_def_injuries_2026.csv": {
-      "checksum": "7afa04eb6bffe7a3606c1bcaf9733de4"
+      "checksum": "08623a71aaf475c18b4de1c04b757a84"
     },
     "data/hiddengame_future_team_injury_adjustments_2026.csv": {
-      "checksum": "12d7732db0409f08873fe2028e0c1a8d"
+      "checksum": "882b6edaeb9552dfae373be41c132914"
     },
     "data/hiddengame_injury_adjustments.csv": {
       "checksum": "c11ad7d4d450731a0bf079c62d6dac5a"
@@ -2202,7 +2202,7 @@
       "checksum": "cc6aa5b5aa95e4c82b5649a10daa27fa"
     },
     "data/nextgen_compact_models.rds": {
-      "checksum": "6883aa7c2dd5265bf334892d7f6dd876"
+      "checksum": "068f15a3f0210fb210ce0933b45623dc"
     },
     "data/nextgen_model_inventory.rds": {
       "checksum": "1b35c5c0db5ba70d8d74300fab3f3d17"
@@ -2247,19 +2247,19 @@
       "checksum": "9f8a5c1bcff55c835c184f5a91fdd756"
     },
     "data/current_results_2026.csv": {
-      "checksum": "71bcd2a46c5a15188817d81fcde9c379"
+      "checksum": "40dc5d9bdb6f2884912b13f8f1f20ea0"
     },
     "data/nextgen_clean_refit_models.rds": {
-      "checksum": "a4de55328b9344c8238848bb5432cf9a"
+      "checksum": "9cdf66f7cf52ea9e09b9dee11e9dd9b3"
     },
     "R/nextgen_probability.R": {
       "checksum": "cba85d3e71d8482dbb059b57d7f50fe7"
     },
     "data/nextgen_probability.rds": {
-      "checksum": "07c8c8b4615f9a8f7f4f6be4e10fdbe8"
+      "checksum": "c2206b3db822ef63073dbedca370af6f"
     },
     "data/nextgen_probability_late.rds": {
-      "checksum": "22b14bd81f4e7e0eadf9af3ea807e049"
+      "checksum": "5a3d7f345040bbbfab3c577a17144ceb"
     },
     "data/circa_million_2026_week_10.csv": {
       "checksum": "0cb056e4fbaca1f32eb74448500ff143"
@@ -2271,10 +2271,10 @@
       "checksum": "f464d9238aa67fc7e48e9ec1840e19c0"
     },
     "data/nextgen_cover.rds": {
-      "checksum": "2184418fdf70ada12c8b0b77e99b5814"
+      "checksum": "716fc14c90289ccb5a15a55df501bb7e"
     },
     "data/nextgen_win_cover.rds": {
-      "checksum": "88378702639b79f567bbaa1fc3faec11"
+      "checksum": "4283ebfc87d202f881478350a4e019d6"
     },
     "R/ensemble_vote.R": {
       "checksum": "3f2792e8c99e0ddcb99c9b53e8176da9"
