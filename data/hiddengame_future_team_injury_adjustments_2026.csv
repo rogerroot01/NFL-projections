@@ -429,7 +429,7 @@ season,week,team,conference,division,off_injury_adj,def_injury_adj
 2026,15,GB,NFC,NFC North,-0.82,0.26
 2026,15,HOU,AFC,AFC South,-1.54,0.32
 2026,15,IND,AFC,AFC South,-0.82,0.00
-2026,15,JAX,AFC,AFC South,0.00,-0.14
+2026,15,JAX,AFC,AFC South,-4.51,-0.14
 2026,15,KC,AFC,AFC West,0.00,0.00
 2026,15,LA,NFC,NFC West,-1.51,0.00
 2026,15,LAC,AFC,AFC West,0.00,0.00
