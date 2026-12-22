@@ -2169,7 +2169,7 @@
       "checksum": "093910ada62c58828eedb9ff8a9e4c6a"
     },
     "data/compact_models.rds": {
-      "checksum": "42b4a8c26c0683f36abe326b5c12ae88"
+      "checksum": "7a6371aa0df68b6d1888ddd95fe50102"
     },
     "data/current_lines_2026.csv": {
       "checksum": "73047702100b9e7ea3f9697a391bf0d2"
@@ -2202,7 +2202,7 @@
       "checksum": "cc6aa5b5aa95e4c82b5649a10daa27fa"
     },
     "data/nextgen_compact_models.rds": {
-      "checksum": "a1f3e2dfe326f10aba4ad17d92401edf"
+      "checksum": "1e7534541e72b8cc525d744b12b62b31"
     },
     "data/nextgen_model_inventory.rds": {
       "checksum": "1b35c5c0db5ba70d8d74300fab3f3d17"
@@ -2250,7 +2250,7 @@
       "checksum": "e09acfab381899eb259dcccd547f23fc"
     },
     "data/nextgen_clean_refit_models.rds": {
-      "checksum": "53f6f8bbeb4440e400e57ce2f4cb4af5"
+      "checksum": "fe997160fcf9f8f9fffca580f025733f"
     },
     "R/nextgen_probability.R": {
       "checksum": "cba85d3e71d8482dbb059b57d7f50fe7"
