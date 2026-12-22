@@ -145,19 +145,19 @@ game_id,season,week,away_team,home_team,spread_line,total_line,away_spread,home_
 2026_15_DEN_LV,2026,15,DEN,LV,-6.5,44.5,-6.5,6.5,-110,-109,-116,-104,-303,246,Roger-provided DraftKings current board,2026-12-15,19.0,25.5,2026-12-15_week15_current,Midweek / Current Odds
 2026_15_DET_MIN,2026,15,DET,MIN,3.5,45.5,3.5,-3.5,-113,-106,-114,-105,160,-191,Roger-provided DraftKings current board,2026-12-15,24.5,21.0,2026-12-15_week15_current,Midweek / Current Odds
 2026_15_NE_KC,2026,15,NE,KC,10.5,38.5,10.5,-10.5,-109,-110,-112,-107,443,-594,Roger-provided DraftKings current board,2026-12-15,24.5,14.0,2026-12-15_week15_current,Midweek / Current Odds
-2026_16_HOU_PHI,2026,16,HOU,PHI,-7,36.5,-6.5,6.5,-115.0,-104.0,-106.0,-113.0,-353,283,Roger-provided DraftKings current board,2026-12-19,17.5,24.0,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_GB_CHI,2026,16,GB,CHI,3.5,49.5,4.5,-4.5,-110.0,-110.0,-109.0,-110.0,158,-189,Roger-provided DraftKings current board,2026-12-19,27.0,22.5,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_BUF_DEN,2026,16,BUF,DEN,-3,51.5,-2.5,2.5,-118.0,-101.0,-104.0,-116.0,-176,148,Roger-provided DraftKings current board,2026-12-19,23.0,25.5,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_LA_SEA,2026,16,LA,SEA,3.5,40.5,4.5,-4.5,-111.0,-108.0,-117.0,-102.0,163,-195,Roger-provided DraftKings current board,2026-12-19,22.5,18.0,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_CIN_IND,2026,16,CIN,IND,-7,53.5,-7.5,7.5,-114.0,-105.0,-110.0,-109.0,-322,261,Roger-provided DraftKings current board,2026-12-19,22.0,29.5,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_WAS_MIN,2026,16,WAS,MIN,7,41.5,6.5,-6.5,-110.0,-110.0,-103.0,-116.0,252,-310,Roger-provided DraftKings current board,2026-12-19,25.0,18.5,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_CLE_BAL,2026,16,CLE,BAL,3,40.5,2.5,-2.5,-114.0,-105.0,-110.0,-110.0,123,-146,Roger-provided DraftKings current board,2026-12-19,22.5,20.0,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_NE_NYJ,2026,16,NE,NYJ,1.5,40.5,2.5,-2.5,-110.0,-110.0,-110.0,-110.0,103,-121,Roger-provided DraftKings current board,2026-12-19,22.0,19.5,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_TB_ATL,2026,16,TB,ATL,-3,42.5,-3.5,3.5,-110.0,-110.0,-109.0,-110.0,-156,131,Roger-provided DraftKings current board,2026-12-19,20.0,23.5,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_ARI_NO,2026,16,ARI,NO,6.5,44.5,3.5,-3.5,-117.0,-103.0,-110.0,-110.0,217,-264,Roger-provided DraftKings current board,2026-12-19,23.5,20.0,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_LAC_MIA,2026,16,LAC,MIA,-4.5,41.5,-3.5,3.5,-111.0,-108.0,-110.0,-110.0,-223,186,Roger-provided DraftKings current board,2026-12-19,19.0,22.5,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_CAR_PIT,2026,16,CAR,PIT,-3,42.5,1.5,-1.5,-104.0,-115.0,-105.0,-114.0,-152,128,Roger-provided DraftKings current board,2026-12-19,22.5,21.0,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_TEN_LV,2026,16,TEN,LV,2.5,51.5,2.5,-2.5,-104.0,-115.0,-110.0,-110.0,130,-154,Roger-provided DraftKings current board,2026-12-19,26.0,23.5,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_SF_KC,2026,16,SF,KC,-3,47.5,-2.5,2.5,-110.0,-110.0,-110.0,-110.0,-178,149,Roger-provided DraftKings current board,2026-12-19,23.0,25.5,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_JAX_DAL,2026,16,JAX,DAL,-3.5,53.5,-3.5,3.5,-104.0,-115.0,-110.0,-110.0,-205,172,Roger-provided DraftKings current board,2026-12-19,25.5,29.0,2026-12-19_week16_current,Midweek / Current Odds
-2026_16_NYG_DET,2026,16,NYG,DET,6,49.5,6.5,-6.5,-110.0,-110.0,-110.0,-110.0,226,-275,Roger-provided DraftKings current board,2026-12-19,28.0,21.5,2026-12-19_week16_current,Midweek / Current Odds
+2026_16_HOU_PHI,2026,16,HOU,PHI,-7,36.5,-7,7,-111,-108,-112,-107,-353,283,Owner-supplied DraftKings board,2026-12-22,14.75,21.75,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_GB_CHI,2026,16,GB,CHI,3.5,49.5,3.5,-3.5,-112,-107,-114,-105,158,-189,Owner-supplied DraftKings board,2026-12-22,26.5,23.0,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_BUF_DEN,2026,16,BUF,DEN,-3,51.5,-3,3,-112,-107,-114,-106,-176,148,Owner-supplied DraftKings board,2026-12-22,24.25,27.25,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_LA_SEA,2026,16,LA,SEA,3.5,40.5,3.5,-3.5,-109,-110,-108,-111,163,-195,Owner-supplied DraftKings board,2026-12-22,22.0,18.5,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_CIN_IND,2026,16,CIN,IND,-7,53.5,-7,7,-112,-107,-114,-105,-322,261,Owner-supplied DraftKings board,2026-12-22,23.25,30.25,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_WAS_MIN,2026,16,WAS,MIN,7,41.5,7,-7,-112,-107,-112,-107,252,-310,Owner-supplied DraftKings board,2026-12-22,24.25,17.25,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_CLE_BAL,2026,16,CLE,BAL,3,40.5,3,-3,-116,-103,-114,-105,123,-146,Owner-supplied DraftKings board,2026-12-22,21.75,18.75,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_NE_NYJ,2026,16,NE,NYJ,1.5,40.5,1.5,-1.5,-112,-107,-115,-104,103,-121,Owner-supplied DraftKings board,2026-12-22,21.0,19.5,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_TB_ATL,2026,16,TB,ATL,-3,42.5,-3,3,-105,-114,-112,-107,-156,131,Owner-supplied DraftKings board,2026-12-22,19.75,22.75,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_ARI_NO,2026,16,ARI,NO,6.5,44.5,6.5,-6.5,-112,-107,-110,-110,217,-264,Owner-supplied DraftKings board,2026-12-22,25.5,19.0,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_LAC_MIA,2026,16,LAC,MIA,-4.5,41.5,-4.5,4.5,-105,-114,-105,-114,-223,186,Owner-supplied DraftKings board,2026-12-22,18.5,23.0,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_CAR_PIT,2026,16,CAR,PIT,-3,42.5,-3,3,-108,-111,-115,-104,-152,128,Owner-supplied DraftKings board,2026-12-22,19.75,22.75,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_TEN_LV,2026,16,TEN,LV,2.5,51.5,2.5,-2.5,101,-121,-117,-103,130,-154,Owner-supplied DraftKings board,2026-12-22,27.0,24.5,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_SF_KC,2026,16,SF,KC,-3,47.5,-3,3,-114,-105,-112,-107,-178,149,Owner-supplied DraftKings board,2026-12-22,22.25,25.25,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_JAX_DAL,2026,16,JAX,DAL,-3.5,53.5,-3.5,3.5,-114,-105,-115,-104,-205,172,Owner-supplied DraftKings board,2026-12-22,25.0,28.5,2026-12-22_week16_current,Midweek / Current Odds
+2026_16_NYG_DET,2026,16,NYG,DET,6,49.5,6,-6,-110,-109,-103,-116,226,-275,Owner-supplied DraftKings board,2026-12-22,27.75,21.75,2026-12-22_week16_current,Midweek / Current Odds
